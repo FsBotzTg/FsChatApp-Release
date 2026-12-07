@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="FsChatApp logo">
+  <title>FsChatApp</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F2540"/>
+      <stop offset="1" stop-color="#0E1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".25" cy=".2" r=".75">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8F72FF"/>
+      <stop offset="1" stop-color="#5B8CFF"/>
+    </linearGradient>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#7C5CFF" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <g filter="url(#sh)">
+    <path transform="translate(63 62) scale(10.7)" fill="url(#bub)" d="M18 4C10.268 4 4 9.82 4 17C4 20.14 5.202 23.02 7.204 25.27L5.6 31.2L11.84 28.94C13.73 29.62 15.81 30 18 30C25.732 30 32 24.18 32 17C32 9.82 25.732 4 18 4Z"/>
+  </g>
+  <path fill="#2EE6A6" d="M300 170Q306 226 362 235Q306 244 300 300Q294 244 238 235Q294 226 300 170Z"/>
+  <circle cx="190" cy="268" r="17" fill="#F2F4FF"/>
+</svg>
