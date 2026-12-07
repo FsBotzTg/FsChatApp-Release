@@ -113,7 +113,7 @@ Free to use, with your privacy built in.
 
 ## 🛡️ Your Privacy
 
-- Phone numbers are not collected in v1, and your email is **never visible** to other users
+- Phone numbers are not collected , and your email is **never visible** to other users
 - Passwords are stored using Argon2id one-way hashing
 - Emails are stored encrypted with AES-256-GCM and HMAC lookup indexing
 - Sessions use short-lived JWT access tokens + rotating refresh tokens, and signing out of all devices is one tap away
