@@ -9,7 +9,7 @@
 Chat one-on-one or in groups. Share photos, videos, voice notes, and stickers.<br>
 Free to use, with your privacy built in.
 
-[![Download](https://img.shields.io/badge/Download-v1.0.0_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FsBotzTg/FsChatApp-Release/releases/download/v1.0.0/app-release.apk)
+[![Download](https://img.shields.io/badge/Download-v1.0.0_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FsBotzTg/FsChatApp-Release/releases/latest/download/FsChatApp.apk)
 ![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Price](https://img.shields.io/badge/Price-Free-blue?style=for-the-badge)
 
