@@ -93,7 +93,7 @@ Free to use, with your privacy built in.
 
 1. **Requirements:** Android 8.0 Oreo (`API 26`) or higher
 2. **Download** [`FsChatApp`](https://github.com/FsBotzTg/FsChatApp-Release/releases/latest/download/app-release.apk) directly or view all versions on the [**Releases page**](https://github.com/FsBotzTg/FsChatApp-Release/releases)
-3. Open `app-release.apk` on your Android phone
+3. Open `FsChatApp.apk` on your Android phone
 4. If prompted, allow **Install unknown apps** for your browser or file manager (and choose **More details → Install anyway** if Play Protect asks on a preview build)
 5. Launch **FsChatApp**, sign up with your email, and enter the 6-digit verification code
 6. Choose a username and start chatting! 🎉
